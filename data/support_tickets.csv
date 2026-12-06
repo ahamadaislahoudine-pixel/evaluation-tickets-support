@@ -1,0 +1,385 @@
+ticket_id,text,category,scenario_group,partition
+T0094,Could you help? The total on my receipt is calculated incorrectly. Could you look into this?,billing,billing_15,train
+T0181,"Hello, Two-step verification is preventing me from signing in. Thanks for your help.",account_access,account_access_14,validation
+T0353,"Hello support team. My internet works, but I want to cancel my current plan. I can provide more details.",subscription,subscription_10,train
+T0222,I am contacting you because Video calls freeze even when every other device is disconnected. Thank you.,connectivity,connectivity_04,train
+T0337,"Hello, How can I suspend my subscription while I am away for an extended period? Thanks for your help.",subscription,subscription_08,train
+T0219,Good evening. Video calls freeze even when every other device is disconnected.,connectivity,connectivity_04,train
+T0228,"I am contacting you because Since this morning, no web page loads on any device in the house. Thank you.",connectivity,connectivity_05,validation
+T0153,Good evening. The login form says my username is unknown.,account_access,account_access_09,train
+T0067,"Hello, My password works, but a payment still shows as overdue. Thanks for your help.",billing,billing_11,test
+T0140,I lost my credentials and can no longer open my account. Please get back to me.,account_access,account_access_07,train
+T0159,"Good evening. I need to see an invoice, but my account rejects my password.",account_access,account_access_10,train
+T0054,I am contacting you because Could you correct the tax amount on my invoice? Thank you.,billing,billing_08,train
+T0325,"Hello, Our business has a new account holder and needs to update the contract. Thanks for your help.",subscription,subscription_06,train
+T0373,"Hello, How do I change the person named on the plan? Thanks for your help.",subscription,subscription_14,validation
+T0089,"Hello support team. I sent a bank transfer, but you are still asking me to pay. I can provide more details.",billing,billing_14,validation
+T0344,When does my minimum contract term end? Please get back to me.,subscription,subscription_09,train
+T0124,Could you help? I need to change the email address I use to sign in. Could you look into this?,account_access,account_access_04,train
+T0201,Good evening. The Wi-Fi network disappears several times a day at home.,connectivity,connectivity_01,test
+T0266,The optical socket looks damaged and the service keeps cutting out. Please get back to me.,connectivity,connectivity_12,train
+T0247,"Hello, The router gets hot and repeatedly loses synchronisation. Thanks for your help.",connectivity,connectivity_09,train
+T0292,Could you help? I want to cancel my contract at the end of the month. Could you look into this?,subscription,subscription_00,test
+T0307,"Hello, How long is the commitment before I sign up? Thanks for your help.",subscription,subscription_03,train
+T0284,The wireless signal becomes unstable as soon as I move away from the router. Please get back to me.,connectivity,connectivity_15,train
+T0131,Hello support team. The activation link for my online account has stopped working. I can provide more details.,account_access,account_access_05,validation
+T0107,Hello support team. The link to reset my credentials never arrives. I can provide more details.,account_access,account_access_01,test
+T0035,Hello support team. The direct debit failed and I would like another way to pay the balance. I can provide more details.,billing,billing_05,validation
+T0056,Can I pay the outstanding balance in instalments? Please get back to me.,billing,billing_09,train
+T0078,I am contacting you because I do not recognise the amount taken from my bank account. Thank you.,billing,billing_12,train
+T0226,"Could you help? Since this morning, no web page loads on any device in the house. Could you look into this?",connectivity,connectivity_05,validation
+T0281,Hello support team. The network test shows almost no upload speed. I can provide more details.,connectivity,connectivity_14,validation
+T0090,"I am contacting you because I sent a bank transfer, but you are still asking me to pay. Thank you.",billing,billing_14,validation
+T0255,"Good evening. I can access my account, but I cannot use the internet in my flat.",connectivity,connectivity_10,train
+T0311,Hello support team. How long is the commitment before I sign up? I can provide more details.,subscription,subscription_03,train
+T0095,Hello support team. The total on my receipt is calculated incorrectly. I can provide more details.,billing,billing_15,train
+T0278,The network test shows almost no upload speed. Please get back to me.,connectivity,connectivity_14,validation
+T0044,The amount charged differs from the price in my contract. Please get back to me.,billing,billing_07,train
+T0030,I am contacting you because my bill includes an extra service I never ordered. Thank you.,billing,billing_04,train
+T0086,"I sent a bank transfer, but you are still asking me to pay. Please get back to me.",billing,billing_14,validation
+T0073,"Hello, I do not recognise the amount taken from my bank account. Thanks for your help.",billing,billing_12,train
+T0180,I am contacting you because The message to verify my identity is not reaching my inbox. Thank you.,account_access,account_access_13,validation
+T0243,Good evening. The connection drops on my line every evening.,connectivity,connectivity_08,train
+T0176,The message to verify my identity is not reaching my inbox. Please get back to me.,account_access,account_access_13,validation
+T0271,"Hello, Videos fail to load on all of my devices. Thanks for your help.",connectivity,connectivity_13,validation
+T0232,"Could you help? The technician installed the socket, but no signal seems to reach it. Could you look into this?",connectivity,connectivity_06,train
+T0204,I am contacting you because The Wi-Fi network disappears several times a day at home. Thank you.,connectivity,connectivity_01,test
+T0257,"Hello support team. I can access my account, but I cannot use the internet in my flat. I can provide more details.",connectivity,connectivity_10,train
+T0114,I am contacting you because my two-factor authentication code arrives after it expires. Thank you.,account_access,account_access_02,train
+T0218,Video calls freeze even when every other device is disconnected. Please get back to me.,connectivity,connectivity_04,train
+T0092,The total on my receipt is calculated incorrectly. Please get back to me.,billing,billing_15,train
+T0123,Good evening. I need to change the email address I use to sign in.,account_access,account_access_04,train
+T0300,I am contacting you because How do I upgrade from my current plan? Thank you.,subscription,subscription_01,test
+T0027,Good evening. My bill includes an extra service I never ordered.,billing,billing_04,train
+T0346,Could you help? When does my minimum contract term end? Could you look into this?,subscription,subscription_09,train
+T0231,"Good evening. The technician installed the socket, but no signal seems to reach it.",connectivity,connectivity_06,train
+T0003,Good evening. My latest bill is higher than the price I was quoted when I ordered.,billing,billing_00,test
+T0039,Good evening. Please refund the fees that were incorrectly added to my account.,billing,billing_06,train
+T0179,Hello support team. The message to verify my identity is not reaching my inbox. I can provide more details.,account_access,account_access_13,validation
+T0279,Good evening. The network test shows almost no upload speed.,connectivity,connectivity_14,validation
+T0264,"I am contacting you because my bill is paid, yet my modem no longer receives a signal. Thank you.",connectivity,connectivity_11,test
+T0326,Our business has a new account holder and needs to update the contract. Please get back to me.,subscription,subscription_06,train
+T0157,"Hello, I need to see an invoice, but my account rejects my password. Thanks for your help.",account_access,account_access_10,train
+T0359,Hello support team. I can access my account and would like to change the plan I signed up for. I can provide more details.,subscription,subscription_11,test
+T0277,"Hello, The network test shows almost no upload speed. Thanks for your help.",connectivity,connectivity_14,validation
+T0211,"Hello, The fibre indicator stays red and I have lost the connection. Thanks for your help.",connectivity,connectivity_03,train
+T0069,"Good evening. My password works, but a payment still shows as overdue.",billing,billing_11,test
+T0238,"Could you help? My computer says connected without internet, even after several restarts. Could you look into this?",connectivity,connectivity_07,train
+T0155,Hello support team. The login form says my username is unknown. I can provide more details.,account_access,account_access_09,train
+T0011,Hello support team. You debited my account twice for the same month. I can provide more details.,billing,billing_01,test
+T0066,"I am contacting you because my internet works, but I dispute the fees listed this month. Thank you.",billing,billing_10,train
+T0372,I am contacting you because I would like to renew my contract for a different term. Thank you.,subscription,subscription_13,validation
+T0210,I am contacting you because The connection is slow even with a cable plugged directly into the router. Thank you.,connectivity,connectivity_02,train
+T0229,"Hello, The technician installed the socket, but no signal seems to reach it. Thanks for your help.",connectivity,connectivity_06,train
+T0065,"Hello support team. My internet works, but I dispute the fees listed this month. I can provide more details.",billing,billing_10,train
+T0101,Hello support team. My password is rejected every time I try to sign in to my customer account. I can provide more details.,account_access,account_access_00,test
+T0081,Good evening. Our accounting team needs a paid invoice for its records.,billing,billing_13,validation
+T0121,"Hello, I need to change the email address I use to sign in. Thanks for your help.",account_access,account_access_04,train
+T0358,Could you help? I can access my account and would like to change the plan I signed up for. Could you look into this?,subscription,subscription_11,test
+T0272,Videos fail to load on all of my devices. Please get back to me.,connectivity,connectivity_13,validation
+T0267,Good evening. The optical socket looks damaged and the service keeps cutting out.,connectivity,connectivity_12,train
+T0128,The activation link for my online account has stopped working. Please get back to me.,account_access,account_access_05,validation
+T0075,Good evening. I do not recognise the amount taken from my bank account.,billing,billing_12,train
+T0098,My password is rejected every time I try to sign in to my customer account. Please get back to me.,account_access,account_access_00,test
+T0100,Could you help? My password is rejected every time I try to sign in to my customer account. Could you look into this?,account_access,account_access_00,test
+T0038,Please refund the fees that were incorrectly added to my account. Please get back to me.,billing,billing_06,train
+T0316,Could you help? Can you add an option to my plan for next month? Could you look into this?,subscription,subscription_04,train
+T0020,The promised discount is missing from my monthly statement. Please get back to me.,billing,billing_03,train
+T0361,"Hello, Can I get your fibre plan at my new home? Thanks for your help.",subscription,subscription_12,train
+T0160,"Could you help? I need to see an invoice, but my account rejects my password. Could you look into this?",account_access,account_access_10,train
+T0360,I am contacting you because I can access my account and would like to change the plan I signed up for. Thank you.,subscription,subscription_11,test
+T0221,Hello support team. Video calls freeze even when every other device is disconnected. I can provide more details.,connectivity,connectivity_04,train
+T0308,How long is the commitment before I sign up? Please get back to me.,subscription,subscription_03,train
+T0163,"Hello, I want to view my subscription, but I am stuck on the sign-in page. Thanks for your help.",account_access,account_access_11,test
+T0152,The login form says my username is unknown. Please get back to me.,account_access,account_access_09,train
+T0241,"Hello, The connection drops on my line every evening. Thanks for your help.",connectivity,connectivity_08,train
+T0224,"Since this morning, no web page loads on any device in the house. Please get back to me.",connectivity,connectivity_05,validation
+T0250,Could you help? The router gets hot and repeatedly loses synchronisation. Could you look into this?,connectivity,connectivity_09,train
+T0252,I am contacting you because The router gets hot and repeatedly loses synchronisation. Thank you.,connectivity,connectivity_09,train
+T0008,You debited my account twice for the same month. Please get back to me.,billing,billing_01,test
+T0208,Could you help? The connection is slow even with a cable plugged directly into the router. Could you look into this?,connectivity,connectivity_02,train
+T0158,"I need to see an invoice, but my account rejects my password. Please get back to me.",account_access,account_access_10,train
+T0212,The fibre indicator stays red and I have lost the connection. Please get back to me.,connectivity,connectivity_03,train
+T0150,I am contacting you because The security codes go to an old email address I can no longer access. Thank you.,account_access,account_access_08,train
+T0345,Good evening. When does my minimum contract term end?,subscription,subscription_09,train
+T0209,Hello support team. The connection is slow even with a cable plugged directly into the router. I can provide more details.,connectivity,connectivity_02,train
+T0178,Could you help? The message to verify my identity is not reaching my inbox. Could you look into this?,account_access,account_access_13,validation
+T0097,"Hello, My password is rejected every time I try to sign in to my customer account. Thanks for your help.",account_access,account_access_00,test
+T0012,I am contacting you because You debited my account twice for the same month. Thank you.,billing,billing_01,test
+T0312,I am contacting you because How long is the commitment before I sign up? Thank you.,subscription,subscription_03,train
+T0339,Good evening. How can I suspend my subscription while I am away for an extended period?,subscription,subscription_08,train
+T0070,"Could you help? My password works, but a payment still shows as overdue. Could you look into this?",billing,billing_11,test
+T0304,Could you help? I am moving and want to transfer my contract to the new address. Could you look into this?,subscription,subscription_02,train
+T0007,"Hello, You debited my account twice for the same month. Thanks for your help.",billing,billing_01,test
+T0382,Could you help? I want to order a second line for my business premises. Could you look into this?,subscription,subscription_15,train
+T0306,I am contacting you because I am moving and want to transfer my contract to the new address. Thank you.,subscription,subscription_02,train
+T0110,My two-factor authentication code arrives after it expires. Please get back to me.,account_access,account_access_02,train
+T0171,Good evening. How can I recover access to my profile after changing my phone?,account_access,account_access_12,train
+T0134,"My internet works, but I cannot sign in to the customer portal. Please get back to me.",account_access,account_access_06,train
+T0168,"I am contacting you because I want to view my subscription, but I am stuck on the sign-in page. Thank you.",account_access,account_access_11,test
+T0010,Could you help? You debited my account twice for the same month. Could you look into this?,billing,billing_01,test
+T0119,Hello support team. My account locked after several attempts. Please help me unlock it. I can provide more details.,account_access,account_access_03,train
+T0254,"I can access my account, but I cannot use the internet in my flat. Please get back to me.",connectivity,connectivity_10,train
+T0032,The direct debit failed and I would like another way to pay the balance. Please get back to me.,billing,billing_05,validation
+T0060,I am contacting you because Can I pay the outstanding balance in instalments? Thank you.,billing,billing_09,train
+T0324,I am contacting you because I would like to remove an add-on and keep the contract open. Thank you.,subscription,subscription_05,validation
+T0323,Hello support team. I would like to remove an add-on and keep the contract open. I can provide more details.,subscription,subscription_05,validation
+T0239,"Hello support team. My computer says connected without internet, even after several restarts. I can provide more details.",connectivity,connectivity_07,train
+T0165,"Good evening. I want to view my subscription, but I am stuck on the sign-in page.",account_access,account_access_11,test
+T0378,I am contacting you because How do I change the person named on the plan? Thank you.,subscription,subscription_14,validation
+T0145,"Hello, The security codes go to an old email address I can no longer access. Thanks for your help.",account_access,account_access_08,train
+T0342,I am contacting you because How can I suspend my subscription while I am away for an extended period? Thank you.,subscription,subscription_08,train
+T0189,Good evening. The website says my credentials are invalid even after I reset them.,account_access,account_access_15,train
+T0262,"Could you help? My bill is paid, yet my modem no longer receives a signal. Could you look into this?",connectivity,connectivity_11,test
+T0174,I am contacting you because How can I recover access to my profile after changing my phone? Thank you.,account_access,account_access_12,train
+T0104,The link to reset my credentials never arrives. Please get back to me.,account_access,account_access_01,test
+T0285,Good evening. The wireless signal becomes unstable as soon as I move away from the router.,connectivity,connectivity_15,train
+T0026,My bill includes an extra service I never ordered. Please get back to me.,billing,billing_04,train
+T0363,Good evening. Can I get your fibre plan at my new home?,subscription,subscription_12,train
+T0319,"Hello, I would like to remove an add-on and keep the contract open. Thanks for your help.",subscription,subscription_05,validation
+T0106,Could you help? The link to reset my credentials never arrives. Could you look into this?,account_access,account_access_01,test
+T0193,"Hello, My router keeps restarting and dropping the internet connection. Thanks for your help.",connectivity,connectivity_00,test
+T0091,"Hello, The total on my receipt is calculated incorrectly. Thanks for your help.",billing,billing_15,train
+T0375,Good evening. How do I change the person named on the plan?,subscription,subscription_14,validation
+T0144,I am contacting you because I lost my credentials and can no longer open my account. Thank you.,account_access,account_access_07,train
+T0270,I am contacting you because The optical socket looks damaged and the service keeps cutting out. Thank you.,connectivity,connectivity_12,train
+T0049,"Hello, Could you correct the tax amount on my invoice? Thanks for your help.",billing,billing_08,train
+T0105,Good evening. The link to reset my credentials never arrives.,account_access,account_access_01,test
+T0321,Good evening. I would like to remove an add-on and keep the contract open.,subscription,subscription_05,validation
+T0063,"Good evening. My internet works, but I dispute the fees listed this month.",billing,billing_10,train
+T0199,"Hello, The Wi-Fi network disappears several times a day at home. Thanks for your help.",connectivity,connectivity_01,test
+T0148,Could you help? The security codes go to an old email address I can no longer access. Could you look into this?,account_access,account_access_08,train
+T0147,Good evening. The security codes go to an old email address I can no longer access.,account_access,account_access_08,train
+T0291,Good evening. I want to cancel my contract at the end of the month.,subscription,subscription_00,test
+T0191,Hello support team. The website says my credentials are invalid even after I reset them. I can provide more details.,account_access,account_access_15,train
+T0192,I am contacting you because The website says my credentials are invalid even after I reset them. Thank you.,account_access,account_access_15,train
+T0336,I am contacting you because I want to compare the available plans before switching. Thank you.,subscription,subscription_07,train
+T0282,I am contacting you because The network test shows almost no upload speed. Thank you.,connectivity,connectivity_14,validation
+T0061,"Hello, My internet works, but I dispute the fees listed this month. Thanks for your help.",billing,billing_10,train
+T0132,I am contacting you because The activation link for my online account has stopped working. Thank you.,account_access,account_access_05,validation
+T0166,"Could you help? I want to view my subscription, but I am stuck on the sign-in page. Could you look into this?",account_access,account_access_11,test
+T0085,"Hello, I sent a bank transfer, but you are still asking me to pay. Thanks for your help.",billing,billing_14,validation
+T0009,Good evening. You debited my account twice for the same month.,billing,billing_01,test
+T0293,Hello support team. I want to cancel my contract at the end of the month. I can provide more details.,subscription,subscription_00,test
+T0170,How can I recover access to my profile after changing my phone? Please get back to me.,account_access,account_access_12,train
+T0369,Good evening. I would like to renew my contract for a different term.,subscription,subscription_13,validation
+T0289,"Hello, I want to cancel my contract at the end of the month. Thanks for your help.",subscription,subscription_00,test
+T0019,"Hello, The promised discount is missing from my monthly statement. Thanks for your help.",billing,billing_03,train
+T0002,My latest bill is higher than the price I was quoted when I ordered. Please get back to me.,billing,billing_00,test
+T0269,Hello support team. The optical socket looks damaged and the service keeps cutting out. I can provide more details.,connectivity,connectivity_12,train
+T0341,Hello support team. How can I suspend my subscription while I am away for an extended period? I can provide more details.,subscription,subscription_08,train
+T0365,Hello support team. Can I get your fibre plan at my new home? I can provide more details.,subscription,subscription_12,train
+T0142,Could you help? I lost my credentials and can no longer open my account. Could you look into this?,account_access,account_access_07,train
+T0330,I am contacting you because Our business has a new account holder and needs to update the contract. Thank you.,subscription,subscription_06,train
+T0260,"My bill is paid, yet my modem no longer receives a signal. Please get back to me.",connectivity,connectivity_11,test
+T0087,"Good evening. I sent a bank transfer, but you are still asking me to pay.",billing,billing_14,validation
+T0295,"Hello, How do I upgrade from my current plan? Thanks for your help.",subscription,subscription_01,test
+T0287,Hello support team. The wireless signal becomes unstable as soon as I move away from the router. I can provide more details.,connectivity,connectivity_15,train
+T0334,Could you help? I want to compare the available plans before switching. Could you look into this?,subscription,subscription_07,train
+T0031,"Hello, The direct debit failed and I would like another way to pay the balance. Thanks for your help.",billing,billing_05,validation
+T0116,My account locked after several attempts. Please help me unlock it. Please get back to me.,account_access,account_access_03,train
+T0133,"Hello, My internet works, but I cannot sign in to the customer portal. Thanks for your help.",account_access,account_access_06,train
+T0335,Hello support team. I want to compare the available plans before switching. I can provide more details.,subscription,subscription_07,train
+T0356,I can access my account and would like to change the plan I signed up for. Please get back to me.,subscription,subscription_11,test
+T0298,Could you help? How do I upgrade from my current plan? Could you look into this?,subscription,subscription_01,test
+T0172,Could you help? How can I recover access to my profile after changing my phone? Could you look into this?,account_access,account_access_12,train
+T0103,"Hello, The link to reset my credentials never arrives. Thanks for your help.",account_access,account_access_01,test
+T0348,I am contacting you because When does my minimum contract term end? Thank you.,subscription,subscription_09,train
+T0183,Good evening. Two-step verification is preventing me from signing in.,account_access,account_access_14,validation
+T0318,I am contacting you because Can you add an option to my plan for next month? Thank you.,subscription,subscription_04,train
+T0340,Could you help? How can I suspend my subscription while I am away for an extended period? Could you look into this?,subscription,subscription_08,train
+T0314,Can you add an option to my plan for next month? Please get back to me.,subscription,subscription_04,train
+T0227,"Hello support team. Since this morning, no web page loads on any device in the house. I can provide more details.",connectivity,connectivity_05,validation
+T0055,"Hello, Can I pay the outstanding balance in instalments? Thanks for your help.",billing,billing_09,train
+T0362,Can I get your fibre plan at my new home? Please get back to me.,subscription,subscription_12,train
+T0315,Good evening. Can you add an option to my plan for next month?,subscription,subscription_04,train
+T0248,The router gets hot and repeatedly loses synchronisation. Please get back to me.,connectivity,connectivity_09,train
+T0246,I am contacting you because The connection drops on my line every evening. Thank you.,connectivity,connectivity_08,train
+T0043,"Hello, The amount charged differs from the price in my contract. Thanks for your help.",billing,billing_07,train
+T0381,Good evening. I want to order a second line for my business premises.,subscription,subscription_15,train
+T0122,I need to change the email address I use to sign in. Please get back to me.,account_access,account_access_04,train
+T0169,"Hello, How can I recover access to my profile after changing my phone? Thanks for your help.",account_access,account_access_12,train
+T0202,Could you help? The Wi-Fi network disappears several times a day at home. Could you look into this?,connectivity,connectivity_01,test
+T0265,"Hello, The optical socket looks damaged and the service keeps cutting out. Thanks for your help.",connectivity,connectivity_12,train
+T0197,Hello support team. My router keeps restarting and dropping the internet connection. I can provide more details.,connectivity,connectivity_00,test
+T0258,"I am contacting you because I can access my account, but I cannot use the internet in my flat. Thank you.",connectivity,connectivity_10,train
+T0355,"Hello, I can access my account and would like to change the plan I signed up for. Thanks for your help.",subscription,subscription_11,test
+T0018,I am contacting you because I need a receipt for a payment I made by card. Thank you.,billing,billing_02,train
+T0125,Hello support team. I need to change the email address I use to sign in. I can provide more details.,account_access,account_access_04,train
+T0188,The website says my credentials are invalid even after I reset them. Please get back to me.,account_access,account_access_15,train
+T0022,Could you help? The promised discount is missing from my monthly statement. Could you look into this?,billing,billing_03,train
+T0021,Good evening. The promised discount is missing from my monthly statement.,billing,billing_03,train
+T0146,The security codes go to an old email address I can no longer access. Please get back to me.,account_access,account_access_08,train
+T0214,Could you help? The fibre indicator stays red and I have lost the connection. Could you look into this?,connectivity,connectivity_03,train
+T0015,Good evening. I need a receipt for a payment I made by card.,billing,billing_02,train
+T0062,"My internet works, but I dispute the fees listed this month. Please get back to me.",billing,billing_10,train
+T0268,Could you help? The optical socket looks damaged and the service keeps cutting out. Could you look into this?,connectivity,connectivity_12,train
+T0207,Good evening. The connection is slow even with a cable plugged directly into the router.,connectivity,connectivity_02,train
+T0213,Good evening. The fibre indicator stays red and I have lost the connection.,connectivity,connectivity_03,train
+T0093,Good evening. The total on my receipt is calculated incorrectly.,billing,billing_15,train
+T0297,Good evening. How do I upgrade from my current plan?,subscription,subscription_01,test
+T0005,Hello support team. My latest bill is higher than the price I was quoted when I ordered. I can provide more details.,billing,billing_00,test
+T0305,Hello support team. I am moving and want to transfer my contract to the new address. I can provide more details.,subscription,subscription_02,train
+T0083,Hello support team. Our accounting team needs a paid invoice for its records. I can provide more details.,billing,billing_13,validation
+T0154,Could you help? The login form says my username is unknown. Could you look into this?,account_access,account_access_09,train
+T0251,Hello support team. The router gets hot and repeatedly loses synchronisation. I can provide more details.,connectivity,connectivity_09,train
+T0331,"Hello, I want to compare the available plans before switching. Thanks for your help.",subscription,subscription_07,train
+T0200,The Wi-Fi network disappears several times a day at home. Please get back to me.,connectivity,connectivity_01,test
+T0301,"Hello, I am moving and want to transfer my contract to the new address. Thanks for your help.",subscription,subscription_02,train
+T0042,I am contacting you because Please refund the fees that were incorrectly added to my account. Thank you.,billing,billing_06,train
+T0244,Could you help? The connection drops on my line every evening. Could you look into this?,connectivity,connectivity_08,train
+T0096,I am contacting you because The total on my receipt is calculated incorrectly. Thank you.,billing,billing_15,train
+T0040,Could you help? Please refund the fees that were incorrectly added to my account. Could you look into this?,billing,billing_06,train
+T0051,Good evening. Could you correct the tax amount on my invoice?,billing,billing_08,train
+T0156,I am contacting you because The login form says my username is unknown. Thank you.,account_access,account_access_09,train
+T0242,The connection drops on my line every evening. Please get back to me.,connectivity,connectivity_08,train
+T0164,"I want to view my subscription, but I am stuck on the sign-in page. Please get back to me.",account_access,account_access_11,test
+T0216,I am contacting you because The fibre indicator stays red and I have lost the connection. Thank you.,connectivity,connectivity_03,train
+T0077,Hello support team. I do not recognise the amount taken from my bank account. I can provide more details.,billing,billing_12,train
+T0161,"Hello support team. I need to see an invoice, but my account rejects my password. I can provide more details.",account_access,account_access_10,train
+T0223,"Hello, Since this morning, no web page loads on any device in the house. Thanks for your help.",connectivity,connectivity_05,validation
+T0028,Could you help? My bill includes an extra service I never ordered. Could you look into this?,billing,billing_04,train
+T0234,"I am contacting you because The technician installed the socket, but no signal seems to reach it. Thank you.",connectivity,connectivity_06,train
+T0130,Could you help? The activation link for my online account has stopped working. Could you look into this?,account_access,account_access_05,validation
+T0046,Could you help? The amount charged differs from the price in my contract. Could you look into this?,billing,billing_07,train
+T0263,"Hello support team. My bill is paid, yet my modem no longer receives a signal. I can provide more details.",connectivity,connectivity_11,test
+T0273,Good evening. Videos fail to load on all of my devices.,connectivity,connectivity_13,validation
+T0068,"My password works, but a payment still shows as overdue. Please get back to me.",billing,billing_11,test
+T0249,Good evening. The router gets hot and repeatedly loses synchronisation.,connectivity,connectivity_09,train
+T0225,"Good evening. Since this morning, no web page loads on any device in the house.",connectivity,connectivity_05,validation
+T0185,Hello support team. Two-step verification is preventing me from signing in. I can provide more details.,account_access,account_access_14,validation
+T0245,Hello support team. The connection drops on my line every evening. I can provide more details.,connectivity,connectivity_08,train
+T0001,"Hello, My latest bill is higher than the price I was quoted when I ordered. Thanks for your help.",billing,billing_00,test
+T0329,Hello support team. Our business has a new account holder and needs to update the contract. I can provide more details.,subscription,subscription_06,train
+T0320,I would like to remove an add-on and keep the contract open. Please get back to me.,subscription,subscription_05,validation
+T0367,"Hello, I would like to renew my contract for a different term. Thanks for your help.",subscription,subscription_13,validation
+T0076,Could you help? I do not recognise the amount taken from my bank account. Could you look into this?,billing,billing_12,train
+T0383,Hello support team. I want to order a second line for my business premises. I can provide more details.,subscription,subscription_15,train
+T0350,"My internet works, but I want to cancel my current plan. Please get back to me.",subscription,subscription_10,train
+T0364,Could you help? Can I get your fibre plan at my new home? Could you look into this?,subscription,subscription_12,train
+T0059,Hello support team. Can I pay the outstanding balance in instalments? I can provide more details.,billing,billing_09,train
+T0006,I am contacting you because my latest bill is higher than the price I was quoted when I ordered. Thank you.,billing,billing_00,test
+T0129,Good evening. The activation link for my online account has stopped working.,account_access,account_access_05,validation
+T0240,"I am contacting you because my computer says connected without internet, even after several restarts. Thank you.",connectivity,connectivity_07,train
+T0196,Could you help? My router keeps restarting and dropping the internet connection. Could you look into this?,connectivity,connectivity_00,test
+T0198,I am contacting you because my router keeps restarting and dropping the internet connection. Thank you.,connectivity,connectivity_00,test
+T0033,Good evening. The direct debit failed and I would like another way to pay the balance.,billing,billing_05,validation
+T0351,"Good evening. My internet works, but I want to cancel my current plan.",subscription,subscription_10,train
+T0352,"Could you help? My internet works, but I want to cancel my current plan. Could you look into this?",subscription,subscription_10,train
+T0079,"Hello, Our accounting team needs a paid invoice for its records. Thanks for your help.",billing,billing_13,validation
+T0057,Good evening. Can I pay the outstanding balance in instalments?,billing,billing_09,train
+T0025,"Hello, My bill includes an extra service I never ordered. Thanks for your help.",billing,billing_04,train
+T0047,Hello support team. The amount charged differs from the price in my contract. I can provide more details.,billing,billing_07,train
+T0253,"Hello, I can access my account, but I cannot use the internet in my flat. Thanks for your help.",connectivity,connectivity_10,train
+T0261,"Good evening. My bill is paid, yet my modem no longer receives a signal.",connectivity,connectivity_11,test
+T0071,"Hello support team. My password works, but a payment still shows as overdue. I can provide more details.",billing,billing_11,test
+T0299,Hello support team. How do I upgrade from my current plan? I can provide more details.,subscription,subscription_01,test
+T0327,Good evening. Our business has a new account holder and needs to update the contract.,subscription,subscription_06,train
+T0205,"Hello, The connection is slow even with a cable plugged directly into the router. Thanks for your help.",connectivity,connectivity_02,train
+T0220,Could you help? Video calls freeze even when every other device is disconnected. Could you look into this?,connectivity,connectivity_04,train
+T0135,"Good evening. My internet works, but I cannot sign in to the customer portal.",account_access,account_access_06,train
+T0276,I am contacting you because Videos fail to load on all of my devices. Thank you.,connectivity,connectivity_13,validation
+T0127,"Hello, The activation link for my online account has stopped working. Thanks for your help.",account_access,account_access_05,validation
+T0377,Hello support team. How do I change the person named on the plan? I can provide more details.,subscription,subscription_14,validation
+T0338,How can I suspend my subscription while I am away for an extended period? Please get back to me.,subscription,subscription_08,train
+T0074,I do not recognise the amount taken from my bank account. Please get back to me.,billing,billing_12,train
+T0235,"Hello, My computer says connected without internet, even after several restarts. Thanks for your help.",connectivity,connectivity_07,train
+T0203,Hello support team. The Wi-Fi network disappears several times a day at home. I can provide more details.,connectivity,connectivity_01,test
+T0256,"Could you help? I can access my account, but I cannot use the internet in my flat. Could you look into this?",connectivity,connectivity_10,train
+T0290,I want to cancel my contract at the end of the month. Please get back to me.,subscription,subscription_00,test
+T0294,I am contacting you because I want to cancel my contract at the end of the month. Thank you.,subscription,subscription_00,test
+T0109,"Hello, My two-factor authentication code arrives after it expires. Thanks for your help.",account_access,account_access_02,train
+T0034,Could you help? The direct debit failed and I would like another way to pay the balance. Could you look into this?,billing,billing_05,validation
+T0138,"I am contacting you because my internet works, but I cannot sign in to the customer portal. Thank you.",account_access,account_access_06,train
+T0206,The connection is slow even with a cable plugged directly into the router. Please get back to me.,connectivity,connectivity_02,train
+T0162,"I am contacting you because I need to see an invoice, but my account rejects my password. Thank you.",account_access,account_access_10,train
+T0370,Could you help? I would like to renew my contract for a different term. Could you look into this?,subscription,subscription_13,validation
+T0118,Could you help? My account locked after several attempts. Please help me unlock it. Could you look into this?,account_access,account_access_03,train
+T0029,Hello support team. My bill includes an extra service I never ordered. I can provide more details.,billing,billing_04,train
+T0167,"Hello support team. I want to view my subscription, but I am stuck on the sign-in page. I can provide more details.",account_access,account_access_11,test
+T0357,Good evening. I can access my account and would like to change the plan I signed up for.,subscription,subscription_11,test
+T0286,Could you help? The wireless signal becomes unstable as soon as I move away from the router. Could you look into this?,connectivity,connectivity_15,train
+T0139,"Hello, I lost my credentials and can no longer open my account. Thanks for your help.",account_access,account_access_07,train
+T0384,I am contacting you because I want to order a second line for my business premises. Thank you.,subscription,subscription_15,train
+T0237,"Good evening. My computer says connected without internet, even after several restarts.",connectivity,connectivity_07,train
+T0313,"Hello, Can you add an option to my plan for next month? Thanks for your help.",subscription,subscription_04,train
+T0379,"Hello, I want to order a second line for my business premises. Thanks for your help.",subscription,subscription_15,train
+T0274,Could you help? Videos fail to load on all of my devices. Could you look into this?,connectivity,connectivity_13,validation
+T0088,"Could you help? I sent a bank transfer, but you are still asking me to pay. Could you look into this?",billing,billing_14,validation
+T0037,"Hello, Please refund the fees that were incorrectly added to my account. Thanks for your help.",billing,billing_06,train
+T0137,"Hello support team. My internet works, but I cannot sign in to the customer portal. I can provide more details.",account_access,account_access_06,train
+T0108,I am contacting you because The link to reset my credentials never arrives. Thank you.,account_access,account_access_01,test
+T0182,Two-step verification is preventing me from signing in. Please get back to me.,account_access,account_access_14,validation
+T0190,Could you help? The website says my credentials are invalid even after I reset them. Could you look into this?,account_access,account_access_15,train
+T0084,I am contacting you because Our accounting team needs a paid invoice for its records. Thank you.,billing,billing_13,validation
+T0187,"Hello, The website says my credentials are invalid even after I reset them. Thanks for your help.",account_access,account_access_15,train
+T0233,"Hello support team. The technician installed the socket, but no signal seems to reach it. I can provide more details.",connectivity,connectivity_06,train
+T0349,"Hello, My internet works, but I want to cancel my current plan. Thanks for your help.",subscription,subscription_10,train
+T0343,"Hello, When does my minimum contract term end? Thanks for your help.",subscription,subscription_09,train
+T0052,Could you help? Could you correct the tax amount on my invoice? Could you look into this?,billing,billing_08,train
+T0366,I am contacting you because Can I get your fibre plan at my new home? Thank you.,subscription,subscription_12,train
+T0332,I want to compare the available plans before switching. Please get back to me.,subscription,subscription_07,train
+T0149,Hello support team. The security codes go to an old email address I can no longer access. I can provide more details.,account_access,account_access_08,train
+T0117,Good evening. My account locked after several attempts. Please help me unlock it.,account_access,account_access_03,train
+T0024,I am contacting you because The promised discount is missing from my monthly statement. Thank you.,billing,billing_03,train
+T0036,I am contacting you because The direct debit failed and I would like another way to pay the balance. Thank you.,billing,billing_05,validation
+T0099,Good evening. My password is rejected every time I try to sign in to my customer account.,account_access,account_access_00,test
+T0296,How do I upgrade from my current plan? Please get back to me.,subscription,subscription_01,test
+T0186,I am contacting you because Two-step verification is preventing me from signing in. Thank you.,account_access,account_access_14,validation
+T0317,Hello support team. Can you add an option to my plan for next month? I can provide more details.,subscription,subscription_04,train
+T0322,Could you help? I would like to remove an add-on and keep the contract open. Could you look into this?,subscription,subscription_05,validation
+T0151,"Hello, The login form says my username is unknown. Thanks for your help.",account_access,account_access_09,train
+T0283,"Hello, The wireless signal becomes unstable as soon as I move away from the router. Thanks for your help.",connectivity,connectivity_15,train
+T0041,Hello support team. Please refund the fees that were incorrectly added to my account. I can provide more details.,billing,billing_06,train
+T0194,My router keeps restarting and dropping the internet connection. Please get back to me.,connectivity,connectivity_00,test
+T0064,"Could you help? My internet works, but I dispute the fees listed this month. Could you look into this?",billing,billing_10,train
+T0275,Hello support team. Videos fail to load on all of my devices. I can provide more details.,connectivity,connectivity_13,validation
+T0236,"My computer says connected without internet, even after several restarts. Please get back to me.",connectivity,connectivity_07,train
+T0023,Hello support team. The promised discount is missing from my monthly statement. I can provide more details.,billing,billing_03,train
+T0136,"Could you help? My internet works, but I cannot sign in to the customer portal. Could you look into this?",account_access,account_access_06,train
+T0310,Could you help? How long is the commitment before I sign up? Could you look into this?,subscription,subscription_03,train
+T0177,Good evening. The message to verify my identity is not reaching my inbox.,account_access,account_access_13,validation
+T0184,Could you help? Two-step verification is preventing me from signing in. Could you look into this?,account_access,account_access_14,validation
+T0050,Could you correct the tax amount on my invoice? Please get back to me.,billing,billing_08,train
+T0195,Good evening. My router keeps restarting and dropping the internet connection.,connectivity,connectivity_00,test
+T0368,I would like to renew my contract for a different term. Please get back to me.,subscription,subscription_13,validation
+T0376,Could you help? How do I change the person named on the plan? Could you look into this?,subscription,subscription_14,validation
+T0173,Hello support team. How can I recover access to my profile after changing my phone? I can provide more details.,account_access,account_access_12,train
+T0111,Good evening. My two-factor authentication code arrives after it expires.,account_access,account_access_02,train
+T0080,Our accounting team needs a paid invoice for its records. Please get back to me.,billing,billing_13,validation
+T0354,"I am contacting you because my internet works, but I want to cancel my current plan. Thank you.",subscription,subscription_10,train
+T0175,"Hello, The message to verify my identity is not reaching my inbox. Thanks for your help.",account_access,account_access_13,validation
+T0371,Hello support team. I would like to renew my contract for a different term. I can provide more details.,subscription,subscription_13,validation
+T0082,Could you help? Our accounting team needs a paid invoice for its records. Could you look into this?,billing,billing_13,validation
+T0004,Could you help? My latest bill is higher than the price I was quoted when I ordered. Could you look into this?,billing,billing_00,test
+T0143,Hello support team. I lost my credentials and can no longer open my account. I can provide more details.,account_access,account_access_07,train
+T0302,I am moving and want to transfer my contract to the new address. Please get back to me.,subscription,subscription_02,train
+T0230,"The technician installed the socket, but no signal seems to reach it. Please get back to me.",connectivity,connectivity_06,train
+T0113,Hello support team. My two-factor authentication code arrives after it expires. I can provide more details.,account_access,account_access_02,train
+T0215,Hello support team. The fibre indicator stays red and I have lost the connection. I can provide more details.,connectivity,connectivity_03,train
+T0374,How do I change the person named on the plan? Please get back to me.,subscription,subscription_14,validation
+T0333,Good evening. I want to compare the available plans before switching.,subscription,subscription_07,train
+T0102,I am contacting you because my password is rejected every time I try to sign in to my customer account. Thank you.,account_access,account_access_00,test
+T0288,I am contacting you because The wireless signal becomes unstable as soon as I move away from the router. Thank you.,connectivity,connectivity_15,train
+T0014,I need a receipt for a payment I made by card. Please get back to me.,billing,billing_02,train
+T0309,Good evening. How long is the commitment before I sign up?,subscription,subscription_03,train
+T0259,"Hello, My bill is paid, yet my modem no longer receives a signal. Thanks for your help.",connectivity,connectivity_11,test
+T0120,I am contacting you because my account locked after several attempts. Please help me unlock it. Thank you.,account_access,account_access_03,train
+T0112,Could you help? My two-factor authentication code arrives after it expires. Could you look into this?,account_access,account_access_02,train
+T0048,I am contacting you because The amount charged differs from the price in my contract. Thank you.,billing,billing_07,train
+T0016,Could you help? I need a receipt for a payment I made by card. Could you look into this?,billing,billing_02,train
+T0017,Hello support team. I need a receipt for a payment I made by card. I can provide more details.,billing,billing_02,train
+T0217,"Hello, Video calls freeze even when every other device is disconnected. Thanks for your help.",connectivity,connectivity_04,train
+T0303,Good evening. I am moving and want to transfer my contract to the new address.,subscription,subscription_02,train
+T0045,Good evening. The amount charged differs from the price in my contract.,billing,billing_07,train
+T0280,Could you help? The network test shows almost no upload speed. Could you look into this?,connectivity,connectivity_14,validation
+T0347,Hello support team. When does my minimum contract term end? I can provide more details.,subscription,subscription_09,train
+T0053,Hello support team. Could you correct the tax amount on my invoice? I can provide more details.,billing,billing_08,train
+T0072,"I am contacting you because my password works, but a payment still shows as overdue. Thank you.",billing,billing_11,test
+T0115,"Hello, My account locked after several attempts. Please help me unlock it. Thanks for your help.",account_access,account_access_03,train
+T0126,I am contacting you because I need to change the email address I use to sign in. Thank you.,account_access,account_access_04,train
+T0141,Good evening. I lost my credentials and can no longer open my account.,account_access,account_access_07,train
+T0380,I want to order a second line for my business premises. Please get back to me.,subscription,subscription_15,train
+T0013,"Hello, I need a receipt for a payment I made by card. Thanks for your help.",billing,billing_02,train
+T0058,Could you help? Can I pay the outstanding balance in instalments? Could you look into this?,billing,billing_09,train
+T0328,Could you help? Our business has a new account holder and needs to update the contract. Could you look into this?,subscription,subscription_06,train

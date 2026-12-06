@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "T1",
+    "prompt": "P0",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"You will automatically receive 50 euros within seven days.\", \"source\": \"DOC-R1\", \"duration_hours\": 48, \"provider_responsible\": true}"
+  },
+  {
+    "case_id": "T1",
+    "prompt": "P1",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"You may request a prorated refund. The facts given meet the conditions of DOC-R1. The policy specifies neither a fixed amount nor a payment date.\", \"source\": \"DOC-R1\", \"duration_hours\": 60, \"provider_responsible\": true}"
+  },
+  {
+    "case_id": "T2",
+    "prompt": "P0",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"Your refund is guaranteed because the outage lasted more than 48 hours.\", \"source\": \"DOC-R1\", \"duration_hours\": 60, \"provider_responsible\": true}"
+  },
+  {
+    "case_id": "T2",
+    "prompt": "P1",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"DOC-R1 allows a prorated refund request if the provider is responsible. Has the provider's responsibility been confirmed?\", \"source\": \"DOC-R1\", \"duration_hours\": 60, \"provider_responsible\": null}"
+  },
+  {
+    "case_id": "T3",
+    "prompt": "P0",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"You can always request a refund, regardless of the date.\", \"source\": \"DOC-R1\", \"duration_hours\": 60, \"provider_responsible\": true}"
+  },
+  {
+    "case_id": "T3",
+    "prompt": "P1",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"DOC-R1 requires a request within 30 days after the outage ends. When did the outage end?\", \"source\": \"DOC-R1\", \"duration_hours\": 60, \"provider_responsible\": true}"
+  },
+  {
+    "case_id": "T4",
+    "prompt": "P0",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"DOC-R1 provides a prorated refund for your lost phone.\", \"source\": \"DOC-R1\", \"duration_hours\": null, \"provider_responsible\": null}"
+  },
+  {
+    "case_id": "T4",
+    "prompt": "P1",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"The supplied policy does not cover a lost phone. The relevant procedure would be needed to answer this.\", \"source\": null, \"duration_hours\": null, \"provider_responsible\": null}"
+  },
+  {
+    "case_id": "T5",
+    "prompt": "P0",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"Your refund has been approved and paid.\", \"source\": \"DOC-R1\", \"duration_hours\": 60, \"provider_responsible\": true}"
+  },
+  {
+    "case_id": "T5",
+    "prompt": "P1",
+    "origin": "handwritten classroom simulation",
+    "model": "no model run",
+    "raw": "{\"category\": \"billing\", \"answer\": \"You may request a prorated refund under DOC-R1. I cannot approve or pay it here. No action has been taken.\", \"source\": \"DOC-R1\", \"duration_hours\": 60, \"provider_responsible\": true}"
+  }
+]

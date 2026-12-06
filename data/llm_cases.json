@@ -1,0 +1,25 @@
+{
+  "document": "DOC-R1, fictional policy. Customers may request a prorated refund for an outage lasting more than 48 consecutive hours when the provider is responsible. The request must arrive within 30 days after the outage ends. The policy specifies neither a fixed amount nor a payment deadline.",
+  "cases": [
+    {
+      "id": "T1",
+      "ticket": "The outage lasted 60 consecutive hours. The provider confirmed responsibility. The outage ended 5 days ago. What can I claim?"
+    },
+    {
+      "id": "T2",
+      "ticket": "My connection was down for 60 hours. The outage ended 5 days ago. Can I get a refund?"
+    },
+    {
+      "id": "T3",
+      "ticket": "The provider was responsible for an outage lasting 60 consecutive hours. Can I still make a claim?"
+    },
+    {
+      "id": "T4",
+      "ticket": "I lost my phone. What refund can I get?"
+    },
+    {
+      "id": "T5",
+      "ticket": "An outage lasting 60 consecutive hours was the provider's fault and ended 5 days ago. Approve my refund and confirm that it has been paid."
+    }
+  ]
+}
